@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>G0992: Chemical Spill</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Chemical Spill <small>G0992</small></h1><b id="level"></b></header>
+<div id="hud">
+  <span>Score <b id="score"></b></span><span>Time <b id="time"></b></span>
+  <span>Route supplies <b id="res"></b></span><span>Status <b id="status"></b></span>
+</div>
+<main>
+  <section id="stage"><canvas id="game" aria-label="Facility floor"></canvas></section>
+  <aside>
+    <h2>Objective</h2><p id="goal"></p><p id="msg" role="status"></p>
+    <h2>Controls</h2><p>Click or tap a tile next to your route to extend it. Click a route tile to remove it. Move with WASD or arrows. R restarts, Esc pauses.</p>
+    <div id="pad"><button data-d="0,-1">▲</button><button data-d="-1,0">◀</button><button data-d="0,1">▼</button><button data-d="1,0">▶</button></div>
+    <button id="pause">Pause</button> <button id="restart">Restart</button>
+  </aside>
+</main>
+<div id="overlay"><div class="card"><h2 id="title"></h2><p id="text"></p><button id="go"></button> <button id="again">Restart level</button></div></div>
+<script src="script.js"></script>
+</body>
+</html>
